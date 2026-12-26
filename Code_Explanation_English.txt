@@ -1,0 +1,68 @@
+MOVIE THEATER TICKET BOOKING SYSTEM
+CODE EXPLANATION
+
+1. Main Class – MovieTheaterApp
+MovieTheaterApp is the main class of the application. It starts the Java Swing
+application and provides the main window and navigation menu. From the menu,
+the user can open the Movie, Customer, Ticket Booking, and Reports sections.
+
+2. Movie Class
+The Movie class represents a movie record. It stores information such as the
+movie title, genre, duration, and ticket price. These details are used when
+managing the movie list and creating ticket bookings.
+
+3. Customer Class
+The Customer class represents a customer record. It stores customer
+information such as name, phone number, and email address. Customer records
+can be managed separately from movie records.
+
+4. Ticket Class
+The Ticket class represents a ticket booking. It connects a customer with a
+movie and stores booking details such as the booking date, show time, and seat
+number. Ticket is the link entity between Movie and Customer.
+
+5. MovieGenre Enum
+MovieGenre is an enum type used to represent the available movie genres.
+Using an enum helps keep genre values consistent. In the graphical interface,
+the genre can be selected using the suitable selection controls provided by
+the application.
+
+6. BookingDate Class
+BookingDate is used to represent and handle the booking date in the project.
+The date is entered through the date control provided in the ticket booking
+form.
+
+7. Java Swing GUI
+Java Swing is used to build the graphical user interface. The application
+contains separate sections/forms for managing movies, customers, ticket
+bookings, and reports. A menu helps the user navigate between these sections.
+
+8. JTable
+JTable is used to display records in a tabular format. It helps users view
+movie, customer, and ticket information in rows and columns.
+
+9. ArrayList and Object Serialization
+ArrayList is used to manage collections of records while the application is
+running. Object serialization is used to save and load records from files.
+The application uses three separate data files:
+- movies.dat – stores movie records
+- customers.dat – stores customer records
+- tickets.dat – stores ticket records
+
+10. Main Project Workflow
+First, movie and customer records can be added to the application. Then a
+ticket can be booked by selecting the relevant customer and movie and entering
+the booking details. The records can be viewed in tables, and the Reports
+section can present booking-related information.
+
+11. Java Concepts Used
+The project demonstrates object-oriented programming concepts such as
+classes, objects, encapsulation, relationships between classes, and an enum
+type. It also uses Java Swing for GUI development, JTable for displaying
+records, ArrayList for managing collections, and object serialization for
+file handling.
+
+Note:
+During the video demonstration, open the corresponding classes and explain
+their fields and methods. Then run the application and demonstrate the forms
+and features that are working in your version of the project.
